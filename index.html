@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f7f4">
+  <meta name="description" content="A little hello. A world of possibility. A playful place to start something great.">
+  <title>Hello World — Every great thing starts here.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="header">
+      <a class="brand" href="#" aria-label="Hello World home">
+        <span class="brand-icon" aria-hidden="true">h<span>↗</span></span>
+        hello<span class="brand-dot">.</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a class="nav-link" href="#possibilities">The possibilities</a>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode" title="Switch theme">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <path d="M20.5 13.2A8.5 8.5 0 0 1 10.8 3.5 8.5 8.5 0 1 0 20.5 13.2Z"/>
+          </svg>
+        </button>
+        <a class="nav-cta" href="#hello">Say hello <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="hello" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="status-dot"></span> SMALL WORDS. BIG BEGINNINGS.</div>
+          <h1 id="hero-title">Hello,<br><span class="world-word">world<span class="period">.</span></span></h1>
+          <p class="hero-description">Every great idea starts with a simple hello.<br class="desktop-break"> Here’s yours. Let’s make something wonderful.</p>
+          <div class="hero-actions">
+            <button class="primary-button" id="hello-button">Say hello back <span aria-hidden="true">↗</span></button>
+            <a class="secondary-link" href="#possibilities">Take a look around <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="greeting-note">
+            <div class="mini-avatars" aria-hidden="true"><span>☺</span><span>✳</span><span>☀</span></div>
+            <p>A friendly little corner of the internet.</p>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="A violet globe surrounded by greetings in different languages" role="img">
+          <div class="art-grid"></div>
+          <span class="orbit orbit-one"></span>
+          <span class="orbit orbit-two"></span>
+          <div class="globe">
+            <svg class="globe-lines" viewBox="0 0 360 360" fill="none" aria-hidden="true">
+              <circle cx="180" cy="180" r="169"/>
+              <ellipse cx="180" cy="180" rx="116" ry="169"/>
+              <ellipse cx="180" cy="180" rx="52" ry="169"/>
+              <ellipse cx="180" cy="180" rx="169" ry="58"/>
+              <ellipse cx="180" cy="180" rx="169" ry="115"/>
+              <path d="M11 180h338M180 11v338"/>
+            </svg>
+            <span class="globe-sparkle">✳</span>
+          </div>
+          <span class="greeting-bubble bubble-one">Hello! <span>👋</span></span>
+          <span class="greeting-bubble bubble-two">Bonjour <span>✦</span></span>
+          <span class="greeting-bubble bubble-three">Hola! <span>☀</span></span>
+          <span class="art-star star-one">✳</span>
+          <span class="art-star star-two">✦</span>
+          <span class="art-label"><span></span> GOOD VIBES, WORLDWIDE</span>
+        </div>
+      </section>
+
+      <section class="possibilities" id="possibilities" aria-labelledby="possibilities-title">
+        <div class="section-heading">
+          <h2 id="possibilities-title">A blank canvas. <span>Endless possibilities.</span></h2>
+          <span class="section-note">THIS IS JUST THE BEGINNING ↙</span>
+        </div>
+        <div class="card-grid">
+          <article class="feature-card">
+            <div class="card-icon purple" aria-hidden="true">✦</div>
+            <h3>Start with a spark.</h3>
+            <p>A tiny idea can become something extraordinary. Give your curiosity a little room to grow.</p>
+            <span class="card-number">01 / IMAGINE</span>
+          </article>
+          <article class="feature-card">
+            <div class="card-icon peach" aria-hidden="true">↗</div>
+            <h3>Make your first move.</h3>
+            <p>You don’t need to have it all figured out. The best adventures begin with one small step.</p>
+            <span class="card-number">02 / CREATE</span>
+          </article>
+          <article class="feature-card">
+            <div class="card-icon green" aria-hidden="true">◎</div>
+            <h3>Put good into the world.</h3>
+            <p>Build something meaningful. Share a little joy. Make the internet a friendlier place.</p>
+            <span class="card-number">03 / CONNECT</span>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Made for new beginnings<span class="footer-star" aria-hidden="true">✳</span></p>
+      <span>A simple hello goes a long way.</span>
+      <a href="#hello">Back to the top ↑</a>
+    </footer>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
